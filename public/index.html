@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EST / IST Time Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Time Converter</h1>
+        <p>Accurately convert between New York time and India Standard Time.</p>
+        
+        <form id="converter-form">
+            <div class="form-group">
+                <label for="datetime">Select Date & Time:</label>
+                <input type="datetime-local" id="datetime" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="direction">Conversion Direction:</label>
+                <select id="direction">
+                    <option value="EST_TO_IST">New York (EST/EDT) to India (IST)</option>
+                    <option value="IST_TO_EST">India (IST) to New York (EST/EDT)</option>
+                </select>
+            </div>
+            
+            <button type="submit">Convert Time</button>
+        </form>
+
+        <div id="result-box" class="hidden">
+            <h3>Conversion Result</h3>
+            <p><strong>From:</strong> <span id="original-time"></span></p>
+            <p><strong>To:</strong> <span id="converted-time" class="highlight"></span></p>
+        </div>
+        
+        <div id="error-box" class="hidden error"></div>
+        <div class="footer">
+         <p>Created by <a href="https://www.linkedin.com/in/waseemahmad786/" target="_blank" rel="noopener noreferrer">Waseem Ahmad</a></p>
+     </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
