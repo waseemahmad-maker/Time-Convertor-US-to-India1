@@ -3,7 +3,7 @@ const { DateTime } = require('luxon');
 const path = require('path');
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // Middleware to parse JSON and serve static frontend files
 app.use(express.json());
